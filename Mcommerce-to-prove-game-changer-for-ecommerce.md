@@ -1,1 +1,1 @@
-M-commerce to prove game-changer for e-commerce, say experts
+M-commerce to prove game-changer for e-commerce, say experts refer: http://www.exchange4media.com/59621_m-commerce-to-prove-game-changer-for-e-commerce-say-experts.html
